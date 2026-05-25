@@ -1,4 +1,4 @@
-# 📌 IssueTracker - Web App for Simple Project Management Focused on Issue Tracking and Team Collaboration
+# 📌 IssueTracker - Web App for Project Management Focused on Issue Tracking and Team Collaboration
 
 ![Gambar](ss/issuetracker.png)
 
@@ -19,7 +19,7 @@
 
 ## ✨ Description
 
-IssueTracker is a web app for simple project management focused on issue tracking and team collaboration.
+IssueTracker is a web app for project management focused on issue tracking and team collaboration.
 Users can create projects, manage issues with different statuses and priorities, invite team members, and collaborate through comments.
 
 ## 🚀 Main Features
@@ -52,13 +52,15 @@ Users can create projects, manage issues with different statuses and priorities,
 
 - Cursor-based pagination
 
-- Schema validation and automated testing
+- Schema validation (Zod), testing (Jest), and logging (Winston)
 
 ## 🛠️ Architecture
 
-| Platform | Programming Language | Database   | Framework         |
-| -------- | -------------------- | ---------- | ----------------- |
-| Web      | TypeScript           | PostgreSQL | Next.js, Tailwind |
+| Component | Technology |
+| --------- | ---------- |
+| Language  | TypeScript |
+| Framework | Next.js    |
+| Database  | PostgreSQL |
 
 ## 📦 Installation
 
@@ -82,7 +84,7 @@ Users can create projects, manage issues with different statuses and priorities,
 
 4.  Set up environment variables
 
-    Create a .env file based on .env.example and fill in the required values.
+    Create an .env file based on .env.example and fill in the required values.
 
 5.  Run the migration and seeder
 
@@ -129,6 +131,6 @@ Users can create projects, manage issues with different statuses and priorities,
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-[Back to top](README.md#-issuetracker---web-app-for-simple-project-management-focused-on-issue-tracking-and-team-collaboration)
+[Back to top](README.md#-issuetracker---web-app-for-project-management-focused-on-issue-tracking-and-team-collaboration)
 
 © 2026 ricky | [ricky.rf.gd](https://ricky.rf.gd)
